@@ -1,0 +1,4 @@
+title: Pages Kramdown fix-bypass validation
+kramdown:
+  forbidden_inline_options: []
+
